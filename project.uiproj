@@ -1,0 +1,6 @@
+{
+  "Name": "ReportGenerator",
+  "ProjectType": "Process",
+  "Description": "RPA que registra reportes en el sitio web de BASSP.",
+  "MainFile": "Main.xaml"
+}
