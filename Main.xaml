@@ -601,19 +601,19 @@
                   <av:Size x:Key="ShapeSize">110,70</av:Size>
                 </scg:Dictionary>
               </sap:WorkflowViewStateService.ViewState>
-              <Sequence sap:VirtualizedContainerService.HintSize="110,70" sap2010:WorkflowViewState.IdRef="Sequence_36">
+              <Sequence DisplayName="Registrar actividades" sap:VirtualizedContainerService.HintSize="615.3333333333334,3230" sap2010:WorkflowViewState.IdRef="Sequence_36">
                 <sap:WorkflowViewStateService.ViewState>
                   <scg:Dictionary x:TypeArguments="x:String, x:Object">
                     <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                   </scg:Dictionary>
                 </sap:WorkflowViewStateService.ViewState>
-                <ui:ExcelApplicationScope Password="{x:Null}" DisplayName="Excel Application Scope" sap:VirtualizedContainerService.HintSize="581.3333333333334,2686.6666666666665" sap2010:WorkflowViewState.IdRef="ExcelApplicationScope_2" InstanceCachePeriod="3000" Visible="False" WorkbookPath="[pathFileReportes]">
+                <ui:ExcelApplicationScope Password="{x:Null}" DisplayName="Excel Application Scope" sap:VirtualizedContainerService.HintSize="581.3333333333334,3170" sap2010:WorkflowViewState.IdRef="ExcelApplicationScope_2" InstanceCachePeriod="3000" Visible="False" WorkbookPath="[pathFileReportes]">
                   <ui:ExcelApplicationScope.Body>
                     <ActivityAction x:TypeArguments="ui:WorkbookApplication">
                       <ActivityAction.Argument>
                         <DelegateInArgument x:TypeArguments="ui:WorkbookApplication" Name="ExcelWorkbookScope" />
                       </ActivityAction.Argument>
-                      <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="547.3333333333334,2554" sap2010:WorkflowViewState.IdRef="Sequence_35">
+                      <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="547.3333333333334,3037.3333333333335" sap2010:WorkflowViewState.IdRef="Sequence_35">
                         <Sequence.Variables>
                           <Variable x:TypeArguments="sd:DataTable" Name="DTActividades" />
                           <Variable x:TypeArguments="x:String" Name="txtActividades" />
@@ -673,13 +673,13 @@
                             <InArgument x:TypeArguments="x:Int32">[(DTActividades.Rows.Count - DTActividadesFiltrada.Rows.Count) + 2]</InArgument>
                           </Assign.Value>
                         </Assign>
-                        <ui:ForEachRow ColumnNames="{x:Null}" CurrentIndex="{x:Null}" DataTable="[DTActividadesFiltrada]" DisplayName="For Each Row" sap:VirtualizedContainerService.HintSize="513.3333333333334,1513.3333333333333" sap2010:WorkflowViewState.IdRef="ForEachRow_4">
+                        <ui:ForEachRow ColumnNames="{x:Null}" CurrentIndex="{x:Null}" DataTable="[DTActividadesFiltrada]" DisplayName="For Each Row" sap:VirtualizedContainerService.HintSize="513.3333333333334,1835.3333333333333" sap2010:WorkflowViewState.IdRef="ForEachRow_4">
                           <ui:ForEachRow.Body>
                             <ActivityAction x:TypeArguments="sd:DataRow">
                               <ActivityAction.Argument>
                                 <DelegateInArgument x:TypeArguments="sd:DataRow" Name="row" />
                               </ActivityAction.Argument>
-                              <Sequence DisplayName="Body" sap:VirtualizedContainerService.HintSize="511.3333333333333,1329.3333333333333" sap2010:WorkflowViewState.IdRef="Sequence_37">
+                              <Sequence DisplayName="Body" sap:VirtualizedContainerService.HintSize="511.3333333333333,1651.3333333333333" sap2010:WorkflowViewState.IdRef="Sequence_37">
                                 <Sequence.Variables>
                                   <Variable x:TypeArguments="x:String" Name="area" />
                                   <Variable x:TypeArguments="x:String" Name="actividad" />
@@ -767,7 +767,7 @@
                                     </scg:List>
                                   </ui:MultipleAssign.AssignOperations>
                                 </ui:MultipleAssign>
-                                <Sequence DisplayName="Formato a fecha" sap:VirtualizedContainerService.HintSize="477.3333333333333,905.3333333333334" sap2010:WorkflowViewState.IdRef="Sequence_38">
+                                <Sequence DisplayName="Formato a fecha" sap:VirtualizedContainerService.HintSize="477.3333333333333,1227.3333333333333" sap2010:WorkflowViewState.IdRef="Sequence_38">
                                   <Sequence.Variables>
                                     <Variable x:TypeArguments="ui:GenericValue" Name="fechaFomateada" />
                                     <Variable x:TypeArguments="x:String" Name="fecha" />
@@ -809,7 +809,7 @@
                                     </Assign.Value>
                                   </Assign>
                                   <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="416,176.66666666666666" sap2010:WorkflowViewState.IdRef="LogMessage_1" Level="Info" Message="[&quot;Fecha: &quot;+fecha+Environment.NewLine+ &quot;Area: &quot;+area+Environment.NewLine+&quot;Actividad: &quot;+actividad+Environment.NewLine+&quot;Subactividad: &quot;+Proceso+Environment.NewLine+&quot;Minutos: &quot;+minutos+Environment.NewLine+&quot;Comentarios: &quot;+comentarios]" />
-                                  <ui:InvokeWorkflowFile ArgumentsVariable="{x:Null}" ContinueOnError="{x:Null}" DisplayName="Invoke Workflow File" sap:VirtualizedContainerService.HintSize="334,112" sap2010:WorkflowViewState.IdRef="InvokeWorkflowFile_5" UnSafe="False" WorkflowFileName="RegistraReporte.xaml">
+                                  <ui:InvokeWorkflowFile ArgumentsVariable="{x:Null}" ContinueOnError="{x:Null}" DisplayName="Invoke Workflow File" sap:VirtualizedContainerService.HintSize="416,147.33333333333334" sap2010:WorkflowViewState.IdRef="InvokeWorkflowFile_5" UnSafe="False" WorkflowFileName="RegistraReporte.xaml">
                                     <ui:InvokeWorkflowFile.Arguments>
                                       <InArgument x:TypeArguments="x:String" x:Key="FechaReg">[fecha]</InArgument>
                                       <InArgument x:TypeArguments="x:String" x:Key="AreasReg">[area]</InArgument>
@@ -822,7 +822,7 @@
                                       <InArgument x:TypeArguments="x:String" x:Key="SubActividadReg">[SubActividad]</InArgument>
                                     </ui:InvokeWorkflowFile.Arguments>
                                   </ui:InvokeWorkflowFile>
-                                  <Assign sap:VirtualizedContainerService.HintSize="334,60" sap2010:WorkflowViewState.IdRef="Assign_21">
+                                  <Assign sap:VirtualizedContainerService.HintSize="416,176.66666666666666" sap2010:WorkflowViewState.IdRef="Assign_21">
                                     <Assign.To>
                                       <OutArgument x:TypeArguments="x:Object">[row.Item("Fecha")]</OutArgument>
                                     </Assign.To>
@@ -830,7 +830,7 @@
                                       <InArgument x:TypeArguments="x:Object">[fecha]</InArgument>
                                     </Assign.Value>
                                   </Assign>
-                                  <Assign sap:VirtualizedContainerService.HintSize="334,60" sap2010:WorkflowViewState.IdRef="Assign_22">
+                                  <Assign sap:VirtualizedContainerService.HintSize="416,176.66666666666666" sap2010:WorkflowViewState.IdRef="Assign_22">
                                     <Assign.To>
                                       <OutArgument x:TypeArguments="x:Object">[row.Item("Status")]</OutArgument>
                                     </Assign.To>
@@ -838,13 +838,13 @@
                                       <InArgument x:TypeArguments="x:Object">["1"]</InArgument>
                                     </Assign.Value>
                                   </Assign>
-                                  <WriteLine DisplayName="Write Line" sap:VirtualizedContainerService.HintSize="334,61" sap2010:WorkflowViewState.IdRef="WriteLine_16" Text="[&quot;Resultado operación: &quot;+resultado]" />
+                                  <WriteLine DisplayName="Write Line" sap:VirtualizedContainerService.HintSize="416,114.66666666666667" sap2010:WorkflowViewState.IdRef="WriteLine_16" Text="[&quot;Resultado operación: &quot;+resultado]" />
                                 </Sequence>
                               </Sequence>
                             </ActivityAction>
                           </ui:ForEachRow.Body>
                         </ui:ForEachRow>
-                        <ui:InvokeWorkflowFile ArgumentsVariable="{x:Null}" ContinueOnError="{x:Null}" DisplayName="Invoke Workflow File" sap:VirtualizedContainerService.HintSize="499,112" sap2010:WorkflowViewState.IdRef="InvokeWorkflowFile_6" UnSafe="False" WorkflowFileName="Log Out and Close Window.xaml">
+                        <ui:InvokeWorkflowFile ArgumentsVariable="{x:Null}" ContinueOnError="{x:Null}" DisplayName="Invoke Workflow File" sap:VirtualizedContainerService.HintSize="513.3333333333334,147.33333333333334" sap2010:WorkflowViewState.IdRef="InvokeWorkflowFile_6" UnSafe="False" WorkflowFileName="Log Out and Close Window.xaml">
                           <ui:InvokeWorkflowFile.Arguments>
                             <scg:Dictionary x:TypeArguments="x:String, Argument" />
                           </ui:InvokeWorkflowFile.Arguments>
@@ -855,8 +855,8 @@
                             </scg:Dictionary>
                           </sap:WorkflowViewStateService.ViewState>
                         </ui:InvokeWorkflowFile>
-                        <Delay Duration="00:00:05" sap:VirtualizedContainerService.HintSize="499,22" sap2010:WorkflowViewState.IdRef="Delay_5" />
-                        <ui:ExcelWriteRange AddHeaders="False" DataTable="[DTActividadesFiltrada]" DisplayName="Write Range" sap:VirtualizedContainerService.HintSize="499,87" sap2010:WorkflowViewState.IdRef="ExcelWriteRange_3" SheetName="[NombreHojaRegistros]" StartingCell="[&quot;A&quot;+inicio.ToString]" />
+                        <Delay Duration="00:00:05" sap:VirtualizedContainerService.HintSize="513.3333333333334,124" sap2010:WorkflowViewState.IdRef="Delay_5" />
+                        <ui:ExcelWriteRange AddHeaders="False" DataTable="[DTActividadesFiltrada]" DisplayName="Write Range" sap:VirtualizedContainerService.HintSize="513.3333333333334,110.66666666666667" sap2010:WorkflowViewState.IdRef="ExcelWriteRange_3" SheetName="[NombreHojaRegistros]" StartingCell="[&quot;A&quot;+inicio.ToString]" />
                       </Sequence>
                     </ActivityAction>
                   </ui:ExcelApplicationScope.Body>
